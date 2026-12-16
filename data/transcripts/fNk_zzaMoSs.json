@@ -1,0 +1,949 @@
+{
+    "video_id": "fNk_zzaMoSs",
+    "language": "en",
+    "is_generated": false,
+    "segments": [
+        {
+            "text": "[Translated by Grant Sanderson. Submit corrections at criblate.com]",
+            "start": 0.0,
+            "duration": 10.92,
+            "end": 10.92
+        },
+        {
+            "text": "The fundamental, root-of-it-all building block for linear algebra is the vector.",
+            "start": 10.92,
+            "duration": 4.3,
+            "end": 15.219999999999999
+        },
+        {
+            "text": "So it's worth making sure that we're all on the same page about what exactly a vector is.",
+            "start": 15.72,
+            "duration": 4.12,
+            "end": 19.84
+        },
+        {
+            "text": "You see, broadly speaking, there are three distinct but related ideas about vectors,",
+            "start": 20.38,
+            "duration": 3.851,
+            "end": 24.230999999999998
+        },
+        {
+            "text": "which I'll call the physics student perspective,",
+            "start": 24.231,
+            "duration": 2.247,
+            "end": 26.478
+        },
+        {
+            "text": "the computer science student perspective, and the mathematician's perspective.",
+            "start": 26.478,
+            "duration": 3.622,
+            "end": 30.1
+        },
+        {
+            "text": "The physics student perspective is that vectors are arrows pointing in space.",
+            "start": 30.88,
+            "duration": 3.52,
+            "end": 34.4
+        },
+        {
+            "text": "What defines a given vector is its length and the direction it's pointing,",
+            "start": 34.94,
+            "duration": 3.398,
+            "end": 38.338
+        },
+        {
+            "text": "but as long as those two facts are the same, you can move it all around,",
+            "start": 38.338,
+            "duration": 3.353,
+            "end": 41.691
+        },
+        {
+            "text": "and it's still the same vector.",
+            "start": 41.691,
+            "duration": 1.469,
+            "end": 43.160000000000004
+        },
+        {
+            "text": "Vectors that live in the flat plane are two-dimensional,",
+            "start": 44.04,
+            "duration": 2.453,
+            "end": 46.493
+        },
+        {
+            "text": "and those sitting in broader space that you and I live in are three-dimensional.",
+            "start": 46.493,
+            "duration": 3.547,
+            "end": 50.04
+        },
+        {
+            "text": "The computer science perspective is that vectors are ordered lists of numbers.",
+            "start": 51.72,
+            "duration": 3.92,
+            "end": 55.64
+        },
+        {
+            "text": "For example, let's say you were doing some analytics about house prices,",
+            "start": 55.64,
+            "duration": 3.636,
+            "end": 59.276
+        },
+        {
+            "text": "and the only features you cared about were square footage and price.",
+            "start": 59.276,
+            "duration": 3.484,
+            "end": 62.760000000000005
+        },
+        {
+            "text": "You might model each house with a pair of numbers,",
+            "start": 63.02,
+            "duration": 2.378,
+            "end": 65.398
+        },
+        {
+            "text": "the first indicating square footage and the second indicating price.",
+            "start": 65.398,
+            "duration": 3.282,
+            "end": 68.67999999999999
+        },
+        {
+            "text": "Notice the order matters here.",
+            "start": 69.32,
+            "duration": 1.72,
+            "end": 71.03999999999999
+        },
+        {
+            "text": "In the lingo, you'd be modeling houses as two-dimensional vectors,",
+            "start": 72.4,
+            "duration": 3.461,
+            "end": 75.861
+        },
+        {
+            "text": "where in this context, vector is pretty much just a fancy word for list,",
+            "start": 75.861,
+            "duration": 3.827,
+            "end": 79.688
+        },
+        {
+            "text": "and what makes it two-dimensional is the fact that the length of that list is two.",
+            "start": 79.688,
+            "duration": 4.352,
+            "end": 84.04
+        },
+        {
+            "text": "The mathematician, on the other hand, seeks to generalize both these views,",
+            "start": 85.64,
+            "duration": 3.661,
+            "end": 89.301
+        },
+        {
+            "text": "basically saying that a vector can be anything where there's a sensible notion of adding",
+            "start": 89.301,
+            "duration": 4.345,
+            "end": 93.646
+        },
+        {
+            "text": "two vectors and multiplying a vector by a number,",
+            "start": 93.646,
+            "duration": 2.44,
+            "end": 96.086
+        },
+        {
+            "text": "operations that I'll talk about later on in this video.",
+            "start": 96.086,
+            "duration": 2.734,
+            "end": 98.82
+        },
+        {
+            "text": "The details of this view are rather abstract, and I actually think it's healthy to ignore",
+            "start": 99.58,
+            "duration": 4.18,
+            "end": 103.75999999999999
+        },
+        {
+            "text": "it until the last video of this series, favoring a more concrete setting in the interim.",
+            "start": 103.76,
+            "duration": 4.18,
+            "end": 107.94
+        },
+        {
+            "text": "But the reason I bring it up here is that it hints at the fact",
+            "start": 108.4,
+            "duration": 3.021,
+            "end": 111.421
+        },
+        {
+            "text": "that the ideas of vector addition and multiplication by",
+            "start": 111.421,
+            "duration": 2.729,
+            "end": 114.15
+        },
+        {
+            "text": "numbers will play an important role throughout linear algebra.",
+            "start": 114.15,
+            "duration": 3.07,
+            "end": 117.22
+        },
+        {
+            "text": "But before I talk about those operations, let's just settle in on",
+            "start": 118.0,
+            "duration": 3.067,
+            "end": 121.06700000000001
+        },
+        {
+            "text": "a specific thought to have in mind when I say the word vector.",
+            "start": 121.067,
+            "duration": 2.973,
+            "end": 124.03999999999999
+        },
+        {
+            "text": "Given the geometric focus that I'm shooting for here,",
+            "start": 124.74,
+            "duration": 2.759,
+            "end": 127.499
+        },
+        {
+            "text": "whenever I introduce a new topic involving vectors,",
+            "start": 127.499,
+            "duration": 2.707,
+            "end": 130.206
+        },
+        {
+            "text": "I want you to first think about an arrow, and specifically,",
+            "start": 130.206,
+            "duration": 3.124,
+            "end": 133.32999999999998
+        },
+        {
+            "text": "think about that arrow inside a coordinate system, like the xy-plane,",
+            "start": 133.33,
+            "duration": 3.644,
+            "end": 136.97400000000002
+        },
+        {
+            "text": "with its tail sitting at the origin.",
+            "start": 136.974,
+            "duration": 1.926,
+            "end": 138.89999999999998
+        },
+        {
+            "text": "This is a little bit different from the physics student perspective,",
+            "start": 139.68,
+            "duration": 2.828,
+            "end": 142.508
+        },
+        {
+            "text": "where vectors can freely sit anywhere they want in space.",
+            "start": 142.508,
+            "duration": 2.412,
+            "end": 144.92000000000002
+        },
+        {
+            "text": "In linear algebra, it's almost always the case",
+            "start": 145.42,
+            "duration": 2.424,
+            "end": 147.844
+        },
+        {
+            "text": "that your vector will be rooted at the origin.",
+            "start": 147.844,
+            "duration": 2.476,
+            "end": 150.32
+        },
+        {
+            "text": "Then, once you understand a new concept in the context of arrows in space,",
+            "start": 150.94,
+            "duration": 3.618,
+            "end": 154.558
+        },
+        {
+            "text": "we'll translate it over to the list of numbers point of view,",
+            "start": 154.558,
+            "duration": 3.031,
+            "end": 157.589
+        },
+        {
+            "text": "which we can do by considering the coordinates of the vector.",
+            "start": 157.589,
+            "duration": 3.031,
+            "end": 160.62
+        },
+        {
+            "text": "Now, while I'm sure that many of you are already familiar with this coordinate system,",
+            "start": 161.44,
+            "duration": 3.716,
+            "end": 165.156
+        },
+        {
+            "text": "it's worth walking through explicitly, since this is where all of the important",
+            "start": 165.156,
+            "duration": 3.456,
+            "end": 168.612
+        },
+        {
+            "text": "back and forth happens between the two perspectives of linear algebra.",
+            "start": 168.612,
+            "duration": 3.068,
+            "end": 171.68
+        },
+        {
+            "text": "Focusing our attention on two dimensions for the moment, you have a horizontal line,",
+            "start": 172.74,
+            "duration": 4.018,
+            "end": 176.758
+        },
+        {
+            "text": "called the x-axis, and a vertical line, called the y-axis.",
+            "start": 176.758,
+            "duration": 2.822,
+            "end": 179.58
+        },
+        {
+            "text": "The place where they intersect is called the origin,",
+            "start": 180.26,
+            "duration": 2.104,
+            "end": 182.364
+        },
+        {
+            "text": "which you should think of as the center of space and the root of all vectors.",
+            "start": 182.364,
+            "duration": 3.156,
+            "end": 185.52
+        },
+        {
+            "text": "After choosing an arbitrary length to represent one,",
+            "start": 186.38,
+            "duration": 2.292,
+            "end": 188.672
+        },
+        {
+            "text": "you make tick marks on each axis to represent this distance.",
+            "start": 188.672,
+            "duration": 2.688,
+            "end": 191.35999999999999
+        },
+        {
+            "text": "When I want to convey the idea of 2D space as a whole,",
+            "start": 192.32,
+            "duration": 2.292,
+            "end": 194.612
+        },
+        {
+            "text": "which you'll see comes up a lot in these videos,",
+            "start": 194.612,
+            "duration": 2.079,
+            "end": 196.691
+        },
+        {
+            "text": "I'll extend these tick marks to make grid lines, but right now,",
+            "start": 196.691,
+            "duration": 2.717,
+            "end": 199.40800000000002
+        },
+        {
+            "text": "they'll actually get a little bit in the way.",
+            "start": 199.408,
+            "duration": 1.952,
+            "end": 201.35999999999999
+        },
+        {
+            "text": "The coordinates of a vector is a pair of numbers that basically gives instructions",
+            "start": 202.0,
+            "duration": 4.402,
+            "end": 206.402
+        },
+        {
+            "text": "for how to get from the tail of that vector at the origin to its tip.",
+            "start": 206.402,
+            "duration": 3.758,
+            "end": 210.16
+        },
+        {
+            "text": "The first number tells you how far to walk along the x-axis,",
+            "start": 210.88,
+            "duration": 3.074,
+            "end": 213.954
+        },
+        {
+            "text": "positive numbers indicating rightward motion,",
+            "start": 213.954,
+            "duration": 2.356,
+            "end": 216.31
+        },
+        {
+            "text": "negative numbers indicating leftward motion, and the second number tells you how",
+            "start": 216.31,
+            "duration": 4.149,
+            "end": 220.459
+        },
+        {
+            "text": "far to walk parallel to the y-axis after that,",
+            "start": 220.459,
+            "duration": 2.408,
+            "end": 222.867
+        },
+        {
+            "text": "positive numbers indicating upward motion, and negative numbers indicating downward",
+            "start": 222.867,
+            "duration": 4.303,
+            "end": 227.17
+        },
+        {
+            "text": "motion.",
+            "start": 227.17,
+            "duration": 0.41,
+            "end": 227.57999999999998
+        },
+        {
+            "text": "To distinguish vectors from points, the convention is to write",
+            "start": 228.14,
+            "duration": 3.003,
+            "end": 231.14299999999997
+        },
+        {
+            "text": "this pair of numbers vertically with square brackets around them.",
+            "start": 231.143,
+            "duration": 3.197,
+            "end": 234.34
+        },
+        {
+            "text": "Every pair of numbers gives you one and only one vector,",
+            "start": 236.34,
+            "duration": 3.262,
+            "end": 239.602
+        },
+        {
+            "text": "and every vector is associated with one and only one pair of numbers.",
+            "start": 239.602,
+            "duration": 4.078,
+            "end": 243.68
+        },
+        {
+            "text": "What about in three dimensions?",
+            "start": 244.64,
+            "duration": 0.86,
+            "end": 245.5
+        },
+        {
+            "text": "Well, you add a third axis, called the z-axis,",
+            "start": 246.2,
+            "duration": 2.712,
+            "end": 248.91199999999998
+        },
+        {
+            "text": "which is perpendicular to both the x and y-axes, and in this case,",
+            "start": 248.912,
+            "duration": 3.95,
+            "end": 252.862
+        },
+        {
+            "text": "each vector is associated with ordered triplet of numbers.",
+            "start": 252.862,
+            "duration": 3.478,
+            "end": 256.34
+        },
+        {
+            "text": "The first tells you how far to move along the x-axis,",
+            "start": 256.86,
+            "duration": 2.987,
+            "end": 259.84700000000004
+        },
+        {
+            "text": "the second tells you how far to move parallel to the y-axis,",
+            "start": 259.847,
+            "duration": 3.437,
+            "end": 263.284
+        },
+        {
+            "text": "and the third one tells you how far to then move parallel to this new z-axis.",
+            "start": 263.284,
+            "duration": 4.396,
+            "end": 267.68
+        },
+        {
+            "text": "Every triplet of numbers gives you one unique vector in space,",
+            "start": 268.4,
+            "duration": 3.415,
+            "end": 271.815
+        },
+        {
+            "text": "and every vector in space gives you exactly one triplet of numbers.",
+            "start": 271.815,
+            "duration": 3.745,
+            "end": 275.56
+        },
+        {
+            "text": "All right, so back to vector addition and multiplication by numbers.",
+            "start": 276.9,
+            "duration": 3.2,
+            "end": 280.09999999999997
+        },
+        {
+            "text": "After all, every topic in linear algebra is going to center around these two operations.",
+            "start": 280.46,
+            "duration": 4.32,
+            "end": 284.78
+        },
+        {
+            "text": "Luckily, each one's pretty straightforward to define.",
+            "start": 285.44,
+            "duration": 2.2,
+            "end": 287.64
+        },
+        {
+            "text": "Let's say we have two vectors, one pointing up and a little to the right,",
+            "start": 288.48,
+            "duration": 3.04,
+            "end": 291.52000000000004
+        },
+        {
+            "text": "and the other one pointing right and down a bit.",
+            "start": 291.52,
+            "duration": 2.04,
+            "end": 293.56
+        },
+        {
+            "text": "To add these two vectors, move the second one so",
+            "start": 293.96,
+            "duration": 2.86,
+            "end": 296.82
+        },
+        {
+            "text": "that its tail sits at the tip of the first one.",
+            "start": 296.82,
+            "duration": 2.86,
+            "end": 299.68
+        },
+        {
+            "text": "Then, if you draw a new vector from the tail of the first one to",
+            "start": 300.3,
+            "duration": 4.092,
+            "end": 304.392
+        },
+        {
+            "text": "where the tip of the second one sits, that new vector is their sum.",
+            "start": 304.392,
+            "duration": 4.348,
+            "end": 308.74
+        },
+        {
+            "text": "This definition of addition, by the way, is pretty much the only time",
+            "start": 312.08,
+            "duration": 3.44,
+            "end": 315.52
+        },
+        {
+            "text": "in linear algebra where we let vectors stray away from the origin.",
+            "start": 315.52,
+            "duration": 3.34,
+            "end": 318.85999999999996
+        },
+        {
+            "text": "Now, why is this a reasonable thing to do?",
+            "start": 319.72,
+            "duration": 1.76,
+            "end": 321.48
+        },
+        {
+            "text": "Why this definition of addition and not some other one?",
+            "start": 321.74,
+            "duration": 2.28,
+            "end": 324.02
+        },
+        {
+            "text": "Well, the way I like to think about it is that each vector represents a certain movement,",
+            "start": 325.52,
+            "duration": 4.425,
+            "end": 329.945
+        },
+        {
+            "text": "a step with a certain distance and direction in space.",
+            "start": 329.945,
+            "duration": 2.735,
+            "end": 332.68
+        },
+        {
+            "text": "If you take a step along the first vector, then take a step in the direction",
+            "start": 333.98,
+            "duration": 3.681,
+            "end": 337.661
+        },
+        {
+            "text": "and distance described by the second vector, the overall effect is just",
+            "start": 337.661,
+            "duration": 3.487,
+            "end": 341.148
+        },
+        {
+            "text": "the same as if you moved along the sum of those two vectors to start with.",
+            "start": 341.148,
+            "duration": 3.632,
+            "end": 344.78000000000003
+        },
+        {
+            "text": "You could think about this as an extension of how",
+            "start": 345.26,
+            "duration": 2.122,
+            "end": 347.382
+        },
+        {
+            "text": "we think about adding numbers on a number line.",
+            "start": 347.382,
+            "duration": 2.078,
+            "end": 349.46
+        },
+        {
+            "text": "One way that we teach kids to think about this, say with 2 plus 5,",
+            "start": 350.18,
+            "duration": 3.292,
+            "end": 353.472
+        },
+        {
+            "text": "is to think of moving two steps to the right followed by another five steps to the right.",
+            "start": 353.472,
+            "duration": 4.488,
+            "end": 357.96
+        },
+        {
+            "text": "The overall effect is the same as if you just took seven steps to the right.",
+            "start": 357.96,
+            "duration": 3.76,
+            "end": 361.71999999999997
+        },
+        {
+            "text": "In fact, let's see how vector addition looks numerically.",
+            "start": 362.66,
+            "duration": 2.82,
+            "end": 365.48
+        },
+        {
+            "text": "The first vector here has coordinates 1, 2, and the second one has coordinates 3,",
+            "start": 366.02,
+            "duration": 5.609,
+            "end": 371.62899999999996
+        },
+        {
+            "text": "negative 1.",
+            "start": 371.629,
+            "duration": 0.831,
+            "end": 372.46000000000004
+        },
+        {
+            "text": "When you take the vector sum using this tip-to-tail method,",
+            "start": 374.36,
+            "duration": 2.933,
+            "end": 377.293
+        },
+        {
+            "text": "you can think of a four-step path from the origin to the tip of the second vector.",
+            "start": 377.293,
+            "duration": 4.127,
+            "end": 381.42
+        },
+        {
+            "text": "Walk 1 to the right, then 2 up, then 3 to the right, then 1 down.",
+            "start": 381.84,
+            "duration": 3.78,
+            "end": 385.61999999999995
+        },
+        {
+            "text": "Reorganizing these steps so that you first do all of the rightward motion,",
+            "start": 386.92,
+            "duration": 4.363,
+            "end": 391.283
+        },
+        {
+            "text": "then do all the vertical motion, you can read it as saying first",
+            "start": 391.283,
+            "duration": 3.831,
+            "end": 395.11400000000003
+        },
+        {
+            "text": "move 1 plus 3 to the right, then move 2 minus 1 up.",
+            "start": 395.114,
+            "duration": 3.066,
+            "end": 398.17999999999995
+        },
+        {
+            "text": "So the new vector has coordinates 1 plus 3 and 2 plus negative 1.",
+            "start": 400.08,
+            "duration": 4.84,
+            "end": 404.91999999999996
+        },
+        {
+            "text": "In general, vector addition in this list of numbers conception",
+            "start": 405.6,
+            "duration": 3.466,
+            "end": 409.06600000000003
+        },
+        {
+            "text": "looks like matching up their terms and adding each one together.",
+            "start": 409.066,
+            "duration": 3.634,
+            "end": 412.7
+        },
+        {
+            "text": "The other fundamental vector operation is multiplication by a number.",
+            "start": 414.64,
+            "duration": 3.72,
+            "end": 418.36
+        },
+        {
+            "text": "Now this is best understood just by looking at a few examples.",
+            "start": 418.86,
+            "duration": 2.52,
+            "end": 421.38
+        },
+        {
+            "text": "If you take the number 2 and multiply it by a given vector,",
+            "start": 421.84,
+            "duration": 3.101,
+            "end": 424.941
+        },
+        {
+            "text": "it means you stretch out that vector so that it's two times as long as when you started.",
+            "start": 424.941,
+            "duration": 4.679,
+            "end": 429.61999999999995
+        },
+        {
+            "text": "If you multiply that vector by, say, one-third,",
+            "start": 430.5,
+            "duration": 2.512,
+            "end": 433.012
+        },
+        {
+            "text": "it means you squish it down so that it's one-third the original length.",
+            "start": 433.012,
+            "duration": 3.848,
+            "end": 436.86
+        },
+        {
+            "text": "When you multiply it by a negative number, like negative 1.8,",
+            "start": 437.64,
+            "duration": 3.618,
+            "end": 441.258
+        },
+        {
+            "text": "then the vector first gets flipped around, then stretched out by that factor of 1.8.",
+            "start": 441.258,
+            "duration": 5.042,
+            "end": 446.29999999999995
+        },
+        {
+            "text": "This process of stretching or squishing or sometimes reversing the direction of",
+            "start": 447.36,
+            "duration": 4.574,
+            "end": 451.934
+        },
+        {
+            "text": "a vector is called scaling, and whenever you catch a number like two or one-third",
+            "start": 451.934,
+            "duration": 4.748,
+            "end": 456.682
+        },
+        {
+            "text": "or negative 1.8 acting like this, scaling some vector, you call it a scalar.",
+            "start": 456.682,
+            "duration": 4.458,
+            "end": 461.14000000000004
+        },
+        {
+            "text": "In fact, throughout linear algebra, one of the main things that numbers do is scale",
+            "start": 461.94,
+            "duration": 4.261,
+            "end": 466.201
+        },
+        {
+            "text": "vectors, so it's common to use the word scalar pretty much interchangeably with the word",
+            "start": 466.201,
+            "duration": 4.568,
+            "end": 470.769
+        },
+        {
+            "text": "number.",
+            "start": 470.769,
+            "duration": 0.411,
+            "end": 471.18
+        },
+        {
+            "text": "Numerically, stretching out a vector by a factor of, say, 2,",
+            "start": 472.02,
+            "duration": 3.463,
+            "end": 475.483
+        },
+        {
+            "text": "corresponds with multiplying each of its components by that factor, 2.",
+            "start": 475.483,
+            "duration": 4.097,
+            "end": 479.58
+        },
+        {
+            "text": "So in the conception of vectors as lists of numbers,",
+            "start": 480.3,
+            "duration": 2.762,
+            "end": 483.062
+        },
+        {
+            "text": "multiplying a given vector by a scalar means multiplying each one of those",
+            "start": 483.062,
+            "duration": 3.984,
+            "end": 487.046
+        },
+        {
+            "text": "components by that scalar.",
+            "start": 487.046,
+            "duration": 1.434,
+            "end": 488.48
+        },
+        {
+            "text": "You'll see in the following videos what I mean when I say linear algebra topics tend to",
+            "start": 490.22,
+            "duration": 4.374,
+            "end": 494.59400000000005
+        },
+        {
+            "text": "revolve around these two fundamental operations,",
+            "start": 494.594,
+            "duration": 2.464,
+            "end": 497.058
+        },
+        {
+            "text": "vector addition and scalar multiplication.",
+            "start": 497.058,
+            "duration": 2.162,
+            "end": 499.21999999999997
+        },
+        {
+            "text": "And I'll talk more in the last video about how and why the",
+            "start": 499.98,
+            "duration": 2.85,
+            "end": 502.83000000000004
+        },
+        {
+            "text": "mathematician thinks only about these operations,",
+            "start": 502.83,
+            "duration": 2.457,
+            "end": 505.287
+        },
+        {
+            "text": "independent and abstracted away from however you choose to represent vectors.",
+            "start": 505.287,
+            "duration": 3.833,
+            "end": 509.12
+        },
+        {
+            "text": "In truth, it doesn't matter whether you think about vectors as fundamentally being arrows",
+            "start": 509.8,
+            "duration": 4.021,
+            "end": 513.821
+        },
+        {
+            "text": "in space, like I'm suggesting you do, that happen to have a nice numerical",
+            "start": 513.821,
+            "duration": 3.389,
+            "end": 517.21
+        },
+        {
+            "text": "representation, or fundamentally as lists of numbers that happen to have a nice",
+            "start": 517.21,
+            "duration": 3.615,
+            "end": 520.825
+        },
+        {
+            "text": "geometric interpretation.",
+            "start": 520.825,
+            "duration": 1.175,
+            "end": 522.0
+        },
+        {
+            "text": "The usefulness of linear algebra has less to do with either one of these",
+            "start": 522.52,
+            "duration": 3.456,
+            "end": 525.976
+        },
+        {
+            "text": "views than it does with the ability to translate back and forth between them.",
+            "start": 525.976,
+            "duration": 3.744,
+            "end": 529.72
+        },
+        {
+            "text": "It gives the data analyst a nice way to conceptualize many lists",
+            "start": 530.14,
+            "duration": 3.398,
+            "end": 533.538
+        },
+        {
+            "text": "of numbers in a visual way, which can seriously clarify patterns",
+            "start": 533.538,
+            "duration": 3.45,
+            "end": 536.988
+        },
+        {
+            "text": "in data and give a global view of what certain operations do.",
+            "start": 536.988,
+            "duration": 3.292,
+            "end": 540.2800000000001
+        },
+        {
+            "text": "And on the flip side, it gives people like physicists and computer",
+            "start": 540.82,
+            "duration": 3.335,
+            "end": 544.1550000000001
+        },
+        {
+            "text": "graphics programmers a language to describe space and the manipulation",
+            "start": 544.155,
+            "duration": 3.587,
+            "end": 547.742
+        },
+        {
+            "text": "of space using numbers that can be crunched and run through a computer.",
+            "start": 547.742,
+            "duration": 3.638,
+            "end": 551.38
+        },
+        {
+            "text": "When I do math-y animations, for example, I start by thinking about what's",
+            "start": 552.3,
+            "duration": 3.571,
+            "end": 555.871
+        },
+        {
+            "text": "actually going on in space, and then get the computer to represent things numerically,",
+            "start": 555.871,
+            "duration": 4.197,
+            "end": 560.068
+        },
+        {
+            "text": "thereby figuring out where to place the pixels on the screen.",
+            "start": 560.068,
+            "duration": 2.992,
+            "end": 563.06
+        },
+        {
+            "text": "And doing that usually relies on a lot of linear algebra understanding.",
+            "start": 563.48,
+            "duration": 3.1,
+            "end": 566.58
+        },
+        {
+            "text": "So there are your vector basics, and in the next video I'll start getting into some",
+            "start": 567.84,
+            "duration": 11.119,
+            "end": 578.9590000000001
+        },
+        {
+            "text": "pretty neat concepts surrounding vectors like span, bases, and linear dependence.",
+            "start": 578.959,
+            "duration": 10.985,
+            "end": 589.944
+        },
+        {
+            "text": "See you then!",
+            "start": 589.944,
+            "duration": 1.876,
+            "end": 591.8199999999999
+        }
+    ]
+}
