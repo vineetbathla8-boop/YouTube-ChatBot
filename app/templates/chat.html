@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Video chat · YouTube Intelligence{% endblock %}
+{% block scripts %}
+  <script type="module" src="{{ url_for('static', filename='js/chat.js') }}"></script>
+{% endblock %}
+{% block navigation %}<a class="text-link" href="{{ url_for('frontend.index') }}">New video <span aria-hidden="true">↗</span></a>{% endblock %}
+{% block content %}
+<section id="no-video" class="no-video" hidden>
+  <h1>Choose a video first.</h1>
+  <p class="lede">Process a video with English captions to start asking questions.</p>
+  <a class="primary" href="{{ url_for('frontend.index') }}">Choose video <span aria-hidden="true">→</span></a>
+</section>
+<div id="workspace" hidden>
+  <h1 class="workspace-title">Video <em>workspace.</em></h1>
+  <div class="workspace-grid">
+    <section class="video-panel panel" aria-labelledby="video-title">
+      <iframe id="player" title="Selected YouTube video" allow="autoplay; encrypted-media; picture-in-picture"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <div class="video-info">
+        <p class="kicker">Source video</p>
+        <h2 id="video-title">Video information</h2>
+        <dl class="facts">
+          <div><dt>Transcript</dt><dd id="language"></dd></div>
+          <div><dt>Indexed chunks</dt><dd id="chunks"></dd></div>
+          <div><dt>Processing time</dt><dd id="processing"></dd></div>
+        </dl>
+        <a id="watch" class="text-link" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+      </div>
+    </section>
+    <section class="assistant-panel panel" aria-labelledby="assistant-title">
+      <header class="chat-header">
+        <h2 id="assistant-title">AI Assistant</h2>
+        <button id="reset" class="quiet" type="button" data-url="{{ url_for('chat.reset_chat') }}" disabled>Reset chat</button>
+      </header>
+      <div class="conversation" id="conversation" role="log" aria-label="Conversation" tabindex="0">
+        <div id="chat-empty">
+          <h3>Ask your first question.</h3>
+          <button type="button" id="suggestion" class="suggestion">What are the main ideas in this video? <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <form id="question-form" class="composer" action="{{ url_for('chat.chat') }}" method="post">
+        <label for="question">Your question</label>
+        <textarea id="question" rows="2" maxlength="2000" required placeholder="Ask about this video…"></textarea>
+        <div class="composer-actions">
+          <p id="chat-status" class="status" role="status"></p>
+          <button id="send" class="primary" type="submit">Send <span aria-hidden="true">↑</span></button>
+        </div>
+      </form>
+    </section>
+  </div>
+</div>
+{% endblock %}
