@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block scripts %}
+  <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}
+{% block content %}
+<div class="landing">
+  <section class="intro" aria-labelledby="page-title">
+    <h1 id="page-title">Chat with a<br><em>YouTube video.</em></h1>
+    <p class="lede">Ask questions about a video and jump to the exact moments behind each answer.</p>
+    <form id="video-form" action="{{ url_for('video.process_video') }}" method="post"
+          data-chat-url="{{ url_for('frontend.chat') }}">
+      <label for="video-url">YouTube video link</label>
+      <div class="input-row">
+        <input id="video-url" type="text" inputmode="url" autocomplete="url" required
+               maxlength="2048" placeholder="Paste a YouTube link" aria-describedby="video-hint video-status">
+        <button class="primary" id="process" type="submit">Process video <span aria-hidden="true">→</span></button>
+      </div>
+      <p id="video-hint" class="hint">Choose a video with English captions.</p>
+      <p id="video-status" class="status" role="status"></p>
+    </form>
+  </section>
+  <aside class="sample" aria-labelledby="sample-title">
+    <div class="graph" aria-hidden="true">
+      <div class="plot">
+        <i class="axis horizontal"></i><i class="axis vertical"></i>
+        <i class="vector"></i><i class="projection"></i>
+        <span class="x-label">x</span><span class="y-label">y</span><span class="v-label">v</span>
+      </div>
+    </div>
+    <div class="sample-info">
+      <p class="kicker">Sample video</p>
+      <h2 id="sample-title">Vectors and coordinates</h2>
+      <button id="use-sample" type="button" data-url="https://www.youtube.com/watch?v=fNk_zzaMoSs">
+        Use this video <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </aside>
+</div>
+{% endblock %}
